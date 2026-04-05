@@ -1,3 +1,4 @@
+<?php  include("auth.php");?>
 <?php include("../includes/header.php"); ?>
 <?php include("../config/db.php"); ?>
 <?php include_once("../includes/notify.php"); ?>
